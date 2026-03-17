@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "source_file": "incoming/sample-invoice.pdf",
+    "textract_job_id": "a1b2c3d4e5f6...",
+    "page_count": 2,
+    "total_blocks": 342,
+    "block_types": {
+      "PAGE": 2,
+      "LINE": 45,
+      "WORD": 198,
+      "KEY_VALUE_SET": 52,
+      "TABLE": 2,
+      "CELL": 36,
+      "MERGED_CELL": 1,
+      "TABLE_TITLE": 1,
+      "SELECTION_ELEMENT": 2
+    }
+  },
+  "form_fields": {
+    "Invoice Number": "INV-2026-0042",
+    "Date": "January 15, 2026",
+    "Due Date": "February 14, 2026",
+    "Bill To": "Jane Smith",
+    "Company": "Smith & Associates LLC",
+    "Address": "123 Business Ave, Suite 400, New York, NY 10001",
+    "Phone": "(555) 123-4567",
+    "Email": "jane@smithassociates.com",
+    "Payment Terms": "Net 30",
+    "PO Number": "PO-8891",
+    "Subtotal": "$4,250.00",
+    "Tax (8.875%)": "$377.19",
+    "Total": "$4,627.19",
+    "Amount Paid": "$0.00",
+    "Balance Due": "$4,627.19"
+  },
+  "tables": [
+    {
+      "title": "Line Items",
+      "headers": ["Description", "Qty", "Unit Price", "Amount"],
+      "rows": [
+        {
+          "Description": "Web Development Services - Phase 1",
+          "Qty": "40",
+          "Unit Price": "$75.00",
+          "Amount": "$3,000.00"
+        },
+        {
+          "Description": "UI/UX Design Consultation",
+          "Qty": "10",
+          "Unit Price": "$100.00",
+          "Amount": "$1,000.00"
+        },
+        {
+          "Description": "Hosting Setup Fee",
+          "Qty": "1",
+          "Unit Price": "$250.00",
+          "Amount": "$250.00"
+        }
+      ]
+    }
+  ],
+  "text": {
+    "by_page": {
+      "1": [
+        "ACME Corporation",
+        "Invoice #INV-2026-0042",
+        "456 Tech Boulevard",
+        "San Francisco, CA 94105",
+        "Date: January 15, 2026",
+        "Due Date: February 14, 2026",
+        "Bill To: Jane Smith",
+        "Smith & Associates LLC",
+        "123 Business Ave, Suite 400",
+        "New York, NY 10001"
+      ],
+      "2": [
+        "Payment Terms: Net 30",
+        "Subtotal: $4,250.00",
+        "Tax (8.875%): $377.19",
+        "Total: $4,627.19",
+        "Thank you for your business!"
+      ]
+    },
+    "full_text": [
+      "ACME Corporation",
+      "Invoice #INV-2026-0042",
+      "456 Tech Boulevard",
+      "San Francisco, CA 94105",
+      "Date: January 15, 2026",
+      "Due Date: February 14, 2026",
+      "Bill To: Jane Smith",
+      "Smith & Associates LLC",
+      "123 Business Ave, Suite 400",
+      "New York, NY 10001",
+      "Payment Terms: Net 30",
+      "Subtotal: $4,250.00",
+      "Tax (8.875%): $377.19",
+      "Total: $4,627.19",
+      "Thank you for your business!"
+    ]
+  },
+  "summary": {
+    "total_form_fields": 15,
+    "total_tables": 1,
+    "total_lines": 15
+  }
+}

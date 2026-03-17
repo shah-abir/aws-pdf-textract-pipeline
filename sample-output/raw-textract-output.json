@@ -1,0 +1,66 @@
+{
+  "source_bucket": "my-document-bucket",
+  "source_key": "incoming/sample-invoice.pdf",
+  "job_id": "a1b2c3d4e5f6...",
+  "num_blocks": 142,
+  "blocks": [
+    {
+      "BlockType": "PAGE",
+      "Geometry": { "BoundingBox": { "Width": 1.0, "Height": 1.0, "Left": 0.0, "Top": 0.0 } },
+      "Id": "page-1-id",
+      "Page": 1
+    },
+    {
+      "BlockType": "LINE",
+      "Text": "ACME Corporation",
+      "Page": 1,
+      "Id": "line-1-id",
+      "Confidence": 99.8
+    },
+    {
+      "BlockType": "LINE",
+      "Text": "Invoice #INV-2026-0042",
+      "Page": 1,
+      "Id": "line-2-id",
+      "Confidence": 99.5
+    },
+    {
+      "BlockType": "KEY_VALUE_SET",
+      "EntityTypes": ["KEY"],
+      "Id": "kv-key-1",
+      "Relationships": [
+        { "Type": "CHILD", "Ids": ["word-invoice-number"] },
+        { "Type": "VALUE", "Ids": ["kv-value-1"] }
+      ]
+    },
+    {
+      "BlockType": "KEY_VALUE_SET",
+      "EntityTypes": ["VALUE"],
+      "Id": "kv-value-1",
+      "Relationships": [
+        { "Type": "CHILD", "Ids": ["word-inv-number-value"] }
+      ]
+    },
+    {
+      "BlockType": "WORD",
+      "Text": "Invoice Number:",
+      "Id": "word-invoice-number",
+      "Confidence": 99.7
+    },
+    {
+      "BlockType": "WORD",
+      "Text": "INV-2026-0042",
+      "Id": "word-inv-number-value",
+      "Confidence": 99.4
+    },
+    {
+      "BlockType": "TABLE",
+      "Id": "table-1-id",
+      "Page": 1,
+      "Relationships": [
+        { "Type": "CHILD", "Ids": ["cell-1-1", "cell-1-2", "cell-2-1", "cell-2-2"] }
+      ],
+      "_comment": "... hundreds more blocks omitted for brevity ..."
+    }
+  ]
+}
